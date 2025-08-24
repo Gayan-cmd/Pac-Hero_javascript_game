@@ -86,17 +86,3 @@ The project is organized into three main files:
     *   Scoring and audio playback.
 
 <br>
-
----
-*This project was built as part of a learning exercise and showcases key concepts in 2D game development with JavaScript.*
-```
-
-***
-
-### 3. Topics (for the "Topics" section on GitHub)
-
-Adding topics makes your repository more discoverable. Copy and paste this list into the topics section on your repository page:
-
-`javascript` `html5-canvas` `game-development` `pacman-game` `arcade-game` `vanilla-js` `html5-game` `javascript-game` `2d-game`
-
-These descriptions and topics will give visitors a clear and professional overview of your "Pac Hero" project.
