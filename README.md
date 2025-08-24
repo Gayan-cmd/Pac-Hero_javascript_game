@@ -4,12 +4,6 @@
 
 <br>
 
-![Pac Hero Gameplay Screenshot](URL_TO_YOUR_SCREENSHOT_HERE)
-
-> **Note:** Replace the URL above with a direct link to a screenshot of your game. You can upload the image to your repository and link to it directly.
-
----
-
 ## ✨ Features
 
 *   **Classic Gameplay**: Navigate a maze, eat pellets, and avoid ghosts.
@@ -36,7 +30,7 @@ To run "Pac Hero" on your local machine, follow these simple steps:
 
 1.  **Clone the repository:**
     ```
-    git clone url
+    git clone https://github.com/Gayan-cmd/Pac-Hero_javascript_game.git
     ```
 
 2.  **Navigate to the project directory:**
