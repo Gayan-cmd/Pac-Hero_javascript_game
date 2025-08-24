@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pac Hero</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="title">Pac Hero</h1>
+  </header>
+
+  <main class="app-main">
+    <section class="game-panel">
+      <div class="hud">
+        <div class="stat">Score: <span id="score">0</span></div>
+        <div class="stat">Lives: <span id="lives">3</span></div>
+        <div class="status-badges">
+          <span id="badgePaused" class="badge hidden">Paused</span>
+          <span id="badgeExited" class="badge hidden">Exited</span>
+          <span id="badgeGameOver" class="badge hidden">Game Over</span>
+          <span id="badgeWin" class="badge hidden">You Win!</span>
+        </div>
+        <div class="spacer"></div>
+        <button id="muteBtn" class="btn small">🔊 Mute</button>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="game" width="672" height="480"></canvas>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn" class="btn primary">Start / Pause</button>
+        <button id="restartBtn" class="btn">Restart (R)</button>
+        <button id="exitBtn" class="btn danger">Exit</button>
+        <div class="hint">Move: Arrow Keys / WASD</div>
+      </div>
+    </section>
+
+    <aside class="info-panel">
+      <h2>How to Play</h2>
+      <div class="info-block">
+        <p>In Pac Hero, traverse the maze, eat pellets to score, and avoid ghosts. Clear all pellets to win.</p>
+      </div>
+
+      <h3>Controls</h3>
+      <ul class="bullets">
+        <li>Move: Arrow Keys or WASD</li>
+        <li>Start/Pause: Start / Pause button</li>
+        <li>Restart: Restart button or press R</li>
+        <li>Exit: Exit button</li>
+        <li>Mute/Unmute: Speaker button</li>
+      </ul>
+
+      <h3>Rules</h3>
+      <ul class="bullets">
+        <li>Normal pellet: +10 points.</li>
+        <li>Special pellet (big, blue): +50 points.</li>
+        <li>Colliding with a ghost costs 1 life.</li>
+        <li>Lose all lives and it’s game over.</li>
+        <li>Eat all pellets (including specials) to win.</li>
+      </ul>
+
+      <div class="tip">
+        Tip: Grab special pellets in safe windows—they’re worth more but often lie deeper in the maze.
+      </div>
+    </aside>
+  </main>
+
+  <footer class="app-footer">
+    <span>Made with HTML5 Canvas + JavaScript</span>
+  </footer>
+
+  <script src="./game.js"></script>
+</body>
+</html>
